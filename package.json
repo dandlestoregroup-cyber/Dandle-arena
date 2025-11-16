@@ -1,0 +1,43 @@
+{
+  "name": "dandle-arena",
+  "version": "1.0.0",
+  "description": "DANDLE ARENA™ - Sales Gamification Platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "node scripts/seed-data.js"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.0.18",
+    "@sendgrid/mail": "^7.7.0",
+    "@supabase/supabase-js": "^2.38.0",
+    "@tanstack/react-query": "^5.12.0",
+    "axios": "^1.6.0",
+    "date-fns": "^2.30.0",
+    "framer-motion": "^10.16.0",
+    "next": "14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.48.0",
+    "react-hot-toast": "^2.4.1",
+    "recharts": "^2.10.0",
+    "tailwindcss": "^3.3.0",
+    "whatsapp-business": "^1.14.3",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.0",
+    "postcss": "^8",
+    "prettier": "^3.1.0",
+    "typescript": "^5"
+  }
+}

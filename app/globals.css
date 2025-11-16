@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --conquest-orange: #F37A1D;
+    --victory-white: #F8F5F0;
+    --domination-black: #2E2E2E;
+    --legend-gold: #A68A64;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-victoryWhite text-dominationBlack;
+  }
+}
+
+@layer components {
+  .arena-gradient {
+    @apply bg-gradient-to-r from-conquestOrange to-legendGold;
+  }
+
+  .victory-button {
+    @apply px-6 py-3 bg-conquestOrange text-victoryWhite font-bold rounded-lg hover:bg-opacity-90 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5;
+  }
+
+  .champion-card {
+    @apply bg-white rounded-xl shadow-lg p-6 border border-legendGold/20 hover:shadow-xl transition-all duration-300 hover:-translate-y-1;
+  }
+
+  .glass-effect {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent arena-gradient;
+  }
+}
+
+@layer utilities {
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+}
